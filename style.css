@@ -145,3 +145,16 @@ details.q{padding:0}
 details.q summary{padding:18px 24px;font-size:15px}
 details.q img{display:block;max-width:100%;margin:0 auto;padding:0 24px 24px}
 details.q .pending{padding:0 24px 20px;font-size:13px;color:var(--soft)}
+
+.pdfs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+a.pdf{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);background:var(--paper);padding:20px 24px;transition:border-color .2s}
+a.pdf:hover{border-color:var(--teal)}
+a.pdf span{font-family:'Noto Serif JP',serif;font-size:18px;color:var(--head);font-weight:600}
+a.pdf small{font-size:12px;color:var(--soft)}
+@media (max-width:700px){.pdfs{grid-template-columns:1fr}}
+
+div.pdf{border:1px solid var(--line);background:var(--paper);padding:20px 24px;display:flex;flex-direction:column;gap:2px}
+div.pdf span{font-family:'Noto Serif JP',serif;font-size:18px;color:var(--head);font-weight:600}
+div.pdf small{font-size:12px;color:var(--soft);margin-bottom:10px}
+div.pdf a{font-size:13px;padding:9px 0;border-top:1px solid var(--line);color:var(--head)}
+div.pdf a:hover{color:var(--teal-dim)}
